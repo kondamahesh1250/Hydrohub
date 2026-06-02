@@ -1,0 +1,74 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+}
+
+h2, h3 {
+  color: #1e90ff;
+}
+
+/* Containers */
+.container {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Buttons */
+button {
+  background-color: #1e90ff;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0f78d1;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+/* Status badges */
+.status-open {
+  color: red;
+  font-weight: bold;
+}
+
+.status-inprogress {
+  color: orange;
+  font-weight: bold;
+}
+
+.status-resolved {
+  color: green;
+  font-weight: bold;
+}
+
